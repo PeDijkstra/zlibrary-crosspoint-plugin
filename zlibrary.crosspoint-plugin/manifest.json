@@ -1,0 +1,14 @@
+{
+  "name": "zlibrary",
+  "title": "Z-Library",
+  "description": "Search and download EPUBs from your Z-Library account",
+  "mount": "settings",
+  "version": "0.1.0",
+  "author": "Codex",
+  "files": [
+    "manifest.json",
+    "plugin.js",
+    "README.md",
+    "credentials.example.json"
+  ]
+}
